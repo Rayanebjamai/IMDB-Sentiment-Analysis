@@ -1,0 +1,12 @@
+Results Discussion
+
+The model achieves approximately a 76% accuracy. Both classes have nearly the same performance, so the classification is balanced between classes.
+We have the same number of false positives and false negatives (585 vs 591).
+So the results are a reasonable baseline since we only have two simple features (VADER + TextBlob).
+
+Recommendations to improve performance
+- We can use richer text features: n-grams, or pre-trained embeddings (e.g., GloVe, BERT) instead of only two polarity scores.
+- Try a larger or deeper network or alternative classifiers (tree-based models, or an LSTM/transformer for sequence modeling).
+- Tune more hyperparameters (learning rate, batch size, regularization) with systematic search (grid or random).
+- Consider cross-validation for more stable estimates.
+- If needed, tune the decision threshold (not 0.5) to trade precision vs recall. 
